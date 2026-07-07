@@ -37,7 +37,7 @@ public class CsvParser {
   private static CSVParser getCsvParser() {
     return new CSVParserBuilder()
       .withSeparator(';')
-      .withIgnoreQuotations(true)
+      .withIgnoreQuotations(false)
       .build();
   }
 
